@@ -77,17 +77,6 @@ window.UNIVERSE_DATA = {
             repo: null
         },
         {
-            id: 'molars',
-            world: 'live',
-            name: 'MOLARS NUTRITION PLATFORM',
-            blurb: 'Commercial nutrition platform and brand system.',
-            what: 'The brand and customer waitlist platform for Molars Nutrition, delivered as founding engineer. React 19 on the Next.js App Router, an interactive molecular canvas with spring physics and cursor repulsion, and serverless Netlify Functions handling waitlist intake.',
-            tech: ['React 19', 'Next.js', 'TypeScript', 'Tailwind CSS', 'HTML5 Canvas', 'Netlify Functions', 'Supabase'],
-            status: 'LIVE',
-            url: 'https://molars.netlify.app/',
-            repo: null
-        },
-        {
             id: 'second-brain',
             world: 'live',
             name: 'SECOND BRAIN',

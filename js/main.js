@@ -79,7 +79,7 @@ document.addEventListener('DOMContentLoaded', () => {
             { url: '../resumes/Backend_Software_Engineer.pdf', name: 'Sangramjeet_Ghosh_Backend_Engineer.pdf' },
             { url: '../resumes/Frontend_Software_Engineer.pdf', name: 'Sangramjeet_Ghosh_Frontend_Engineer.pdf' },
             { url: '../resumes/Desktop_Systems_Automation_Engineer.pdf', name: 'Sangramjeet_Ghosh_Desktop_Automation.pdf' },
-            { url: '../resumes/Sangramjeet_Ghosh_UK_CV.pdf', name: 'Sangramjeet_Ghosh_Master_CV.pdf' }
+            { url: '../resumes/Sangramjeet_Ghosh_CV.pdf', name: 'Sangramjeet_Ghosh_Master_CV.pdf' }
         ];
         resumes.forEach((item, i) => {
             setTimeout(() => {

@@ -195,35 +195,6 @@ window.PROJECTS_DATA = [
         challenges: "Navigating complex dynamic modal forms with unpredictable input fields, file upload dialogs, and anti-bot measures. Solved by reusing authenticated Chrome CDP sessions and implementing fuzzy question-answering with Groq LLM.",
         stack: ["Python", "Playwright", "Chrome CDP", "Groq LLM", "SQLite", "pdflatex", "BeautifulSoup4", "Jinja2"]
     },
-    {
-        id: "molars",
-        title: "Molars Nutrition Platform",
-        subtitle: "Founding Engineer · Commercial Brand System",
-        tier: "flagship",
-        tierLabel: "⭐ High-Impact Flagship",
-        status: "Production Startup Platform",
-        statusType: "live",
-        isPrivate: true,
-        accessNote: "Commercial Startup Platform (Founding Engineer)",
-        url: "https://molars.netlify.app/",
-        displayUrl: "molars.netlify.app",
-        tagline: "Commercial startup platform built with React 19, Next.js, and an interactive molecular canvas component.",
-        metrics: [
-            { label: "Lighthouse Score", value: "95+ Score" },
-            { label: "Canvas Frame Rate", value: "60 FPS" },
-            { label: "Frontend Stack", value: "React 19" },
-            { label: "Infrastructure", value: "Serverless" }
-        ],
-        desc: "Architected and delivered the official brand and customer waitlist web platform as Founding Engineer for Molars Nutrition. Built with React 19, Next.js, and Tailwind CSS, featuring an interactive molecular canvas with physics-based cursor repulsion and serverless Netlify Functions.",
-        architecture: [
-            { step: "01. React 19 Modern Architecture", detail: "Next.js App Router with React 19 concurrent features, zero hydration mismatches, and optimized Core Web Vitals." },
-            { step: "02. Molecular Physics Canvas", detail: "Custom HTML5 Canvas rendering interactive molecular nodes with spring physics and cursor repulsion at 60 FPS." },
-            { step: "03. Serverless Ingestion", detail: "Netlify Functions (waitlist.mts) handling transactional email dispatch, client validation, and Supabase synchronization." },
-            { step: "04. Responsive Design System", detail: "Mobile-first typography and accessible layouts delivering 95+ Google Lighthouse scores across all metrics." }
-        ],
-        challenges: "Rendering interactive molecular physics on mobile browsers without draining battery or causing scroll jank. Solved by writing an optimized requestAnimationFrame canvas loop with offscreen buffer caching.",
-        stack: ["React 19", "Next.js", "TypeScript", "Tailwind CSS", "HTML5 Canvas", "Netlify Functions", "Supabase"]
-    },
 
     /* ========================================================
        TIER 2: PRODUCTION SAAS & DEPLOYED SYSTEMS (8 Projects)
