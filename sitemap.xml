@@ -1,13 +1,344 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://jeetintech.github.io/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://jeetintech.github.io/html/life.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-post-event-windblown-portrait-01.webp</image:loc>
+      <image:title>Sangramjeet Ghosh candid outdoor portrait in a black suit</image:title>
+      <image:caption>Candid outdoor close-up in a black suit right after the campus ceremony.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-textured-scarf-portrait-02.webp</image:loc>
+      <image:title>Sangramjeet Ghosh indoor portrait wearing a grey patterned scarf</image:title>
+      <image:caption>Indoor close-up portrait in a grey patterned scarf and white collared shirt.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-black-suit-outdoor-portrait-03.webp</image:loc>
+      <image:title>Sangramjeet Ghosh standing outdoors in a tailored black suit and sunglasses</image:title>
+      <image:caption>Full-length formal portrait in an all-black suit and dark sunglasses outdoors.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-vintage-armchair-formal-portrait-04.webp</image:loc>
+      <image:title>Sangramjeet Ghosh seated in a vintage leather armchair in a black suit</image:title>
+      <image:caption>Seated in a classic dark leather armchair wearing a black tailored suit.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-waistcoat-dress-shirt-portrait-05.webp</image:loc>
+      <image:title>Sangramjeet Ghosh wearing a black formal shirt and waistcoat</image:title>
+      <image:caption>Indoor formal portrait in a black dress shirt and patterned waistcoat lapel.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-black-overcoat-kashmiri-shawl-06.webp</image:loc>
+      <image:title>Sangramjeet Ghosh in a black overcoat and embroidered shawl</image:title>
+      <image:caption>Standing indoor portrait pairing a black overcoat with an embroidered paisley shawl.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-monochrome-shades-studio-portrait-07.webp</image:loc>
+      <image:title>Sangramjeet Ghosh black and white studio portrait with round sunglasses</image:title>
+      <image:caption>Black-and-white studio portrait in a dark double-breasted blazer and round sunglasses.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-unfiltered-close-up-portrait-08.webp</image:loc>
+      <image:title>Sangramjeet Ghosh casual close-up portrait</image:title>
+      <image:caption>Natural indoor close-up portrait in a casual black t-shirt.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-monochrome-satin-shirt-portrait-09.webp</image:loc>
+      <image:title>Sangramjeet Ghosh monochrome studio portrait in a black button-down shirt</image:title>
+      <image:caption>Black-and-white studio frame in a relaxed black button-down shirt.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-sunlit-doorway-monochrome-10.webp</image:loc>
+      <image:title>Sangramjeet Ghosh black and white mirror portrait by a window</image:title>
+      <image:caption>Black-and-white mirror portrait in a textured white shirt beside a sunlit window.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-crisp-white-shirt-shades-11.webp</image:loc>
+      <image:title>Sangramjeet Ghosh portrait in white shirt and sunglasses</image:title>
+      <image:caption>Afternoon sunlit portrait in a white collared shirt and rectangular sunglasses.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-golden-hour-linen-portrait-12.webp</image:loc>
+      <image:title>Sangramjeet Ghosh in warm golden hour sunlight wearing a white shirt</image:title>
+      <image:caption>Warm afternoon light portrait in a textured white shirt and dark sunglasses.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-minimal-black-shirt-portrait-13.webp</image:loc>
+      <image:title>Sangramjeet Ghosh portrait wearing a black button-down shirt</image:title>
+      <image:caption>Clean indoor portrait in a classic black button-down shirt.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-early-blazer-throwback-14.webp</image:loc>
+      <image:title>Sangramjeet Ghosh throwback portrait in a black blazer</image:title>
+      <image:caption>Throwback portrait wearing a black patterned-lapel blazer and white shirt.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-farewell-auditorium-seat-15.webp</image:loc>
+      <image:title>Sangramjeet Ghosh seated in the college farewell auditorium</image:title>
+      <image:caption>Seated in the farewell auditorium wearing an all-black suit and silk tie.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-with-faculty-mentor-16.webp</image:loc>
+      <image:title>Sangramjeet Ghosh posing with a faculty mentor at college</image:title>
+      <image:caption>With a college faculty mentor indoors during the farewell celebration.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-with-professor-on-farewell-day-17.webp</image:loc>
+      <image:title>Sangramjeet Ghosh with a college professor on farewell day</image:title>
+      <image:caption>Smiling alongside a college professor after the farewell ceremony.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-uniform-day-classroom-squad-18.webp</image:loc>
+      <image:title>Sangramjeet Ghosh with engineering classmates in college uniform</image:title>
+      <image:caption>Last-year uniform day in the classroom with five engineering classmates.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-classroom-bench-memories-19.webp</image:loc>
+      <image:title>Sangramjeet Ghosh sitting with friends in a college classroom</image:title>
+      <image:caption>Sitting along the classroom bench row with friends during final-year uniform day.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-last-day-classroom-trio-20.webp</image:loc>
+      <image:title>Sangramjeet Ghosh with classmates on the last day of college classes</image:title>
+      <image:caption>Smiling with two classmates during the final semester uniform day.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-signed-farewell-shirt-solo-21.webp</image:loc>
+      <image:title>Sangramjeet Ghosh wearing a signed college farewell t-shirt</image:title>
+      <image:caption>Wearing the custom photo-printed white farewell shirt covered in classmates&#x27; signatures.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-signed-farewell-shirts-duo-22.webp</image:loc>
+      <image:title>Sangramjeet Ghosh and a friend in signed college farewell shirts</image:title>
+      <image:caption>Showing off matching signature-covered farewell shirts with a close friend.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-final-day-signed-shirt-trio-23.webp</image:loc>
+      <image:title>Sangramjeet Ghosh with friends in signed farewell shirts on campus</image:title>
+      <image:caption>With two friends wearing handwritten farewell shirts on the final day of college.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-degree-folder-collection-day-24.webp</image:loc>
+      <image:title>Sangramjeet Ghosh holding his Malla Reddy University degree folder</image:title>
+      <image:caption>Holding the official Malla Reddy University degree folder in a maroon kurta alongside a classmate.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-farewell-lawn-trio-25.webp</image:loc>
+      <image:title>Sangramjeet Ghosh with college classmates on the campus lawn in formal wear</image:title>
+      <image:caption>On the college lawn in black suits alongside a classmate on farewell day.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-university-convocation-stage-26.webp</image:loc>
+      <image:title>Sangramjeet Ghosh receiving graduation certificate on stage at Malla Reddy University</image:title>
+      <image:caption>Receiving the graduation certificate on stage at Malla Reddy University in a maroon kurta and convocation stole.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-campus-tower-formal-candid-27.webp</image:loc>
+      <image:title>Sangramjeet Ghosh in a black suit on the Malla Reddy University campus</image:title>
+      <image:caption>Side-profile candid in a tailored black suit in front of the university tower.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-campus-grounds-farewell-duo-28.webp</image:loc>
+      <image:title>Sangramjeet Ghosh with a classmate in front of the university building</image:title>
+      <image:caption>Standing with a close college buddy in front of the academic block on farewell day.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-post-ceremony-lawn-lineup-29.webp</image:loc>
+      <image:title>Sangramjeet Ghosh and college friends in formal suits on the lawn</image:title>
+      <image:caption>With college friends on the sunny campus lawn after the farewell ceremony.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-university-palms-suit-frame-30.webp</image:loc>
+      <image:title>Sangramjeet Ghosh standing by campus palm trees in a black suit</image:title>
+      <image:caption>Outdoor portrait beside the campus palms in a charcoal-black suit.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-campus-architecture-formal-shot-31.webp</image:loc>
+      <image:title>Sangramjeet Ghosh posing in a black suit by the university tower</image:title>
+      <image:caption>Standing in front of the white university clock tower in a dark suit and sunglasses.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-convocation-stole-seated-portrait-32.webp</image:loc>
+      <image:title>Sangramjeet Ghosh wearing convocation stole in the graduation hall</image:title>
+      <image:caption>Seated in the graduation hall wearing an embroidered maroon kurta and university stole.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-morning-campus-commute-33.webp</image:loc>
+      <image:title>Sangramjeet Ghosh on the way to college lectures with backpack and lanyard</image:title>
+      <image:caption>Early-morning college selfie in a formal blazer, ID lanyard, and backpack.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-tiered-lecture-hall-selfie-34.webp</image:loc>
+      <image:title>Sangramjeet Ghosh taking a selfie inside a university lecture hall</image:title>
+      <image:caption>High-angle candid selfie with a classmate inside the tiered college lecture hall.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-classroom-blazer-throwback-35.webp</image:loc>
+      <image:title>Sangramjeet Ghosh inside a college classroom in formal blazer</image:title>
+      <image:caption>Early college classroom snapshot in a formal black blazer and white shirt.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-farewell-hallway-selfie-36.webp</image:loc>
+      <image:title>Sangramjeet Ghosh farewell selfie with a friend in formal attire</image:title>
+      <image:caption>In an all-black suit taking a quick selfie with a classmate during farewell evening.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-evening-gown-suit-selfie-37.webp</image:loc>
+      <image:title>Sangramjeet Ghosh in a black suit smiling with a friend</image:title>
+      <image:caption>Smiling in a black suit and tie beside a friend in a maroon evening gown.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-suited-trio-in-the-hall-38.webp</image:loc>
+      <image:title>Sangramjeet Ghosh and two friends in black blazers</image:title>
+      <image:caption>Leaning in with two friends in black blazers for a farewell selfie.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-shades-blazers-duo-39.webp</image:loc>
+      <image:title>Sangramjeet Ghosh and a friend wearing sunglasses and black blazers</image:title>
+      <image:caption>Indoor selfie with a friend wearing dark sunglasses and black blazers.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-bouquet-smiles-trio-40.webp</image:loc>
+      <image:title>Sangramjeet Ghosh smiling outdoors with friends holding flowers</image:title>
+      <image:caption>Outdoors with two friends holding farewell flowers after the ceremony.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-bow-tie-suit-duo-41.webp</image:loc>
+      <image:title>Sangramjeet Ghosh with a friend in a tuxedo outdoors</image:title>
+      <image:caption>Posing outdoors on the lawn with a friend in a black bow tie tuxedo.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-lecture-hall-corridor-reunion-42.webp</image:loc>
+      <image:title>Sangramjeet Ghosh with a friend outside a university lecture hall</image:title>
+      <image:caption>Standing outside Lecture Hall 5 in formal suit and tie with a friend.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-after-program-trio-43.webp</image:loc>
+      <image:title>Sangramjeet Ghosh post-ceremony selfie with two friends</image:title>
+      <image:caption>Post-ceremony selfie with two friends inside the campus building.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-farewell-lawn-squad-44.webp</image:loc>
+      <image:title>Sangramjeet Ghosh wide group selfie with friends on the campus lawn</image:title>
+      <image:caption>Wide group selfie with friends laughing in formals and sarees on the lawn.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-kurta-blazer-lawn-duo-45.webp</image:loc>
+      <image:title>Sangramjeet Ghosh in a black suit with a friend in a black kurta</image:title>
+      <image:caption>With a friend in a patterned black kurta outdoors in bright sunlight.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-garden-sunlight-selfie-46.webp</image:loc>
+      <image:title>Sangramjeet Ghosh outdoors in a black blazer with a friend</image:title>
+      <image:caption>Outdoors in a black blazer and sunglasses beside a friend in orange.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-cinematic-poster-edit-47.webp</image:loc>
+      <image:title>Sangramjeet Ghosh and a friend in a stylized cinematic poster edit</image:title>
+      <image:caption>Stylized action-poster edit featuring Sangramjeet Ghosh in a black suit with a friend.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-evening-celebration-candid-48.webp</image:loc>
+      <image:title>Sangramjeet Ghosh in a black tuxedo with a friend at an evening celebration</image:title>
+      <image:caption>Smiling in a black tuxedo alongside a friend in a purple saree at an evening function.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-sunny-campus-lawn-crew-49.webp</image:loc>
+      <image:title>Sangramjeet Ghosh group selfie with college friends outdoors</image:title>
+      <image:caption>Group selfie outdoors on the lawn with four friends.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-black-suit-crimson-duo-50.webp</image:loc>
+      <image:title>Sangramjeet Ghosh standing outdoors with a friend</image:title>
+      <image:caption>Standing outdoors on campus with a close friend in a crimson shirt.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-garden-party-group-selfie-51.webp</image:loc>
+      <image:title>Sangramjeet Ghosh group selfie with friends at a garden gathering</image:title>
+      <image:caption>Lighthearted group selfie with friends dressed in formals and festive sarees.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-durga-puja-maroon-silk-kurta-52.webp</image:loc>
+      <image:title>Sangramjeet Ghosh wearing a maroon embroidered kurta during Durga Puja</image:title>
+      <image:caption>Outdoors during Durga Puja celebrations in an embroidered maroon silk kurta and sunglasses.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-bijoya-dashami-smiles-53.webp</image:loc>
+      <image:title>Sangramjeet Ghosh celebrating Bijoya Dashami in traditional kurta with family</image:title>
+      <image:caption>Celebrating Bijoya Dashami in an embroidered ivory kurta with sindoor tilak and family.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-sindoor-khela-family-blessings-54.webp</image:loc>
+      <image:title>Sangramjeet Ghosh with family during Bijoya Dashami sindoor khela</image:title>
+      <image:caption>Warm Bijoya Dashami evening portrait in an ivory kurta after sindoor khela.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-night-mela-embroidered-kurta-55.webp</image:loc>
+      <image:title>Sangramjeet Ghosh in an embroidered ivory kurta at a night festival fair</image:title>
+      <image:caption>Standing at an illuminated night cultural fair wearing an ivory embroidered kurta pajama.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-festive-night-silhouette-56.webp</image:loc>
+      <image:title>Sangramjeet Ghosh side profile in a white kurta at a night festival</image:title>
+      <image:caption>Side-profile shot at a night festival wearing a white chikankari kurta and man bun.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-on-the-road-bus-travel-57.webp</image:loc>
+      <image:title>Sangramjeet Ghosh bus travel selfie in a white kurta</image:title>
+      <image:caption>Relaxed window-seat selfie in a white kurta during a highway bus journey.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-hyderabad-wall-arrival-58.webp</image:loc>
+      <image:title>Sangramjeet Ghosh selfie in front of a Hyderabad wall mural</image:title>
+      <image:caption>Quick selfie in front of the Hyderabad graphic wall during a city outing.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-city-outing-with-shades-59.webp</image:loc>
+      <image:title>Sangramjeet Ghosh travel selfie with a friend in sunglasses</image:title>
+      <image:caption>Playful travel selfie with a friend in matching sunglasses against an orange mural.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-weekend-mural-laughs-60.webp</image:loc>
+      <image:title>Sangramjeet Ghosh smiling with a friend during a weekend city outing</image:title>
+      <image:caption>Smiling travel snapshot with a friend in front of the bold geometric wall.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-bright-daylight-white-tee-61.webp</image:loc>
+      <image:title>Sangramjeet Ghosh sunlit outdoor selfie in a white t-shirt and sunglasses</image:title>
+      <image:caption>Sun-washed outdoor portrait in a clean white t-shirt and rectangular shades.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-all-white-mirror-reflection-62.webp</image:loc>
+      <image:title>Sangramjeet Ghosh full-length mirror selfie in an all-white outfit</image:title>
+      <image:caption>Full-length mirror selfie in an all-white casual shirt and matching trousers.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-golden-hour-yellow-tee-63.webp</image:loc>
+      <image:title>Sangramjeet Ghosh golden hour selfie in yellow striped t-shirt and blue sunglasses</image:title>
+      <image:caption>Bright outdoor selfie in a mustard-and-black striped tee and blue aviators.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-elevator-doodle-mirror-selfie-64.webp</image:loc>
+      <image:title>Sangramjeet Ghosh candid mirror selfie in a quote-decorated elevator</image:title>
+      <image:caption>Candid mirror selfie inside an elevator framed by hand-drawn motivational quotes.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeetintech.github.io/images/life/sangramjeet-ghosh-crimson-shirt-outdoor-walk-65.webp</image:loc>
+      <image:title>Sangramjeet Ghosh outdoor selfie in a crimson shirt and sunglasses</image:title>
+      <image:caption>Casual daytime selfie in a deep red button-down shirt and dark sunglasses.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://jeetintech.github.io/html/gallery.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>
