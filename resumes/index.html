@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resumes &amp; CV | Sangramjeet Ghosh — Direct Links &amp; PDFs</title>
+
+    <meta name="description" content="Direct online PDF viewer and downloads for all 8 tailored resumes and the complete 2-page Master CV of Sangramjeet Ghosh — AI/ML Systems Engineer &amp; Full-Stack Architect.">
+    <meta name="author" content="Sangramjeet Ghosh">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://jeetintech.github.io/resumes/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Resumes &amp; CV | Sangramjeet Ghosh">
+    <meta property="og:description" content="View, share, or download all 8 tailored resumes and the 2-page Master CV directly in your browser.">
+    <meta property="og:image" content="https://jeetintech.github.io/images/logo1.png">
+    <meta property="og:url" content="https://jeetintech.github.io/resumes/">
+    <meta property="og:site_name" content="Sangramjeet Ghosh Portfolio">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Resumes &amp; CV | Sangramjeet Ghosh">
+    <meta name="twitter:description" content="All 8 tailored resumes and complete 2-page Master CV with direct shareable links.">
+    <meta name="twitter:image" content="https://jeetintech.github.io/images/logo1.png">
+
+    <link rel="icon" type="image/png" href="../images/logo1.png">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="../css/resume-viewer.css?v=1.0">
+</head>
+<body>
+    <div class="rv-backdrop" aria-hidden="true"></div>
+
+    <header class="rv-header">
+        <a href="../" class="rv-logo">Portfolio<span class="rv-logo-dot">.</span></a>
+        <nav class="rv-nav" aria-label="Primary navigation">
+            <a href="../">Portfolio</a>
+            <a href="../html/gallery.html" class="rv-hide-sm">Credentials</a>
+            <a href="../html/life.html" class="rv-hide-sm">Life</a>
+            <a href="../resumes/" class="active">Resumes</a>
+        </nav>
+    </header>
+
+    <main class="rv-hub">
+        <section class="rv-hub-intro">
+            <span class="rv-hub-eyebrow">Direct Resume Links</span>
+            <h1 class="rv-hub-title">Resumes &amp; <span>Master CV</span></h1>
+            <p class="rv-hub-sub">
+                Every profile opens in a fast, full-page browser viewer with selectable text, clickable links, and one-click PDF downloads. Share any short URL directly with clients or recruiters.
+            </p>
+            <div class="rv-hub-actions">
+                <a class="rv-btn-primary" href="../cv/">
+                    <i class="bx bx-file"></i> Open Master CV
+                </a>
+                <a class="rv-btn-ghost" href="../agentic-resume/">
+                    <i class="bx bx-bot"></i> Open AI &amp; Agentic Resume
+                </a>
+            </div>
+        </section>
+
+        <section class="rv-hub-grid" id="rvHubGrid" aria-label="Available resumes"></section>
+    </main>
+
+    <footer class="rv-footer">
+        <div class="rv-footer-brand">Sangramjeet Ghosh</div>
+        <p>Architecting Intelligent Systems &middot; Updated Dec 2026 &middot; <a href="../" style="text-decoration:underline;color:#b6bec8;">jeetintech.github.io</a></p>
+    </footer>
+
+    <div class="rv-toast" id="rvToast" role="status" aria-live="polite"></div>
+
+    <script src="../js/resume-catalog.js?v=1.0"></script>
+    <script>
+        (function () {
+            'use strict';
+            const grid = document.getElementById('rvHubGrid');
+            const toast = document.getElementById('rvToast');
+            const origin = window.RESUME_SITE_ORIGIN || 'https://jeetintech.github.io';
+            const catalog = window.RESUME_CATALOG || [];
+            let timer = null;
+
+            function showToast(msg) {
+                toast.textContent = msg;
+                toast.classList.add('show');
+                clearTimeout(timer);
+                timer = setTimeout(() => toast.classList.remove('show'), 2200);
+            }
+
+            function copyUrl(url) {
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(url).then(
+                        () => showToast('Copied ' + url.replace(/^https?:\/\//, '')),
+                        () => fallbackCopy(url)
+                    );
+                } else {
+                    fallbackCopy(url);
+                }
+            }
+
+            function fallbackCopy(text) {
+                const ta = document.createElement('textarea');
+                ta.value = text;
+                ta.setAttribute('readonly', '');
+                ta.style.position = 'fixed';
+                ta.style.opacity = '0';
+                document.body.appendChild(ta);
+                ta.select();
+                try {
+                    document.execCommand('copy');
+                    showToast('Direct link copied');
+                } catch (err) {
+                    showToast('Could not copy link');
+                }
+                document.body.removeChild(ta);
+            }
+
+            grid.innerHTML = catalog.map((item) => {
+                const pg = item.pages === 1 ? '1 page' : item.pages + ' pages';
+                const fullUrl = origin + '/' + item.slug;
+                const displayUrl = 'jeetintech.github.io/' + item.slug;
+                return (
+                    '<article class="rv-card' + (item.featured ? ' featured' : '') + '">' +
+                        '<div class="rv-card-top">' +
+                            '<div class="rv-card-icon"><i class="bx ' + item.icon + '"></i></div>' +
+                            '<span class="rv-card-pill">' + pg + ' · ' + item.sizeLabel + '</span>' +
+                        '</div>' +
+                        '<h2 class="rv-card-title">' + item.title + '</h2>' +
+                        '<div class="rv-card-role">' + item.role + '</div>' +
+                        '<p class="rv-card-desc">' + item.description + '</p>' +
+                        '<div class="rv-card-slug">' +
+                            '<span>' + displayUrl + '</span>' +
+                            '<button type="button" class="rv-card-copy-mini" data-copy="' + fullUrl + '" title="Copy direct link" aria-label="Copy link for ' + item.title + '">' +
+                                '<i class="bx bx-copy"></i>' +
+                            '</button>' +
+                        '</div>' +
+                        '<div class="rv-card-actions">' +
+                            '<a class="rv-btn-primary" href="../' + item.slug + '/"><i class="bx bx-show"></i> View Online</a>' +
+                            '<a class="rv-icon-btn" href="./' + item.pdfFile + '" download="' + item.downloadName + '" title="Download PDF" aria-label="Download ' + item.title + ' PDF"><i class="bx bx-download"></i></a>' +
+                            '<a class="rv-icon-btn" href="./' + item.pdfFile + '" target="_blank" rel="noopener" title="Open raw PDF" aria-label="Open raw ' + item.title + ' PDF"><i class="bx bx-link-external"></i></a>' +
+                        '</div>' +
+                    '</article>'
+                );
+            }).join('');
+
+            grid.addEventListener('click', (e) => {
+                const btn = e.target.closest('[data-copy]');
+                if (btn) copyUrl(btn.getAttribute('data-copy'));
+            });
+        })();
+    </script>
+</body>
+</html>

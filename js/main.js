@@ -108,13 +108,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
     window.downloadAllResumes = function() {
         const resumes = [
-            { url: '../resumes/AI_Agentic_Systems_Engineer.pdf', name: 'Sangramjeet_Ghosh_AI_Agentic_Engineer.pdf' },
-            { url: '../resumes/Full_Stack_Software_Engineer.pdf', name: 'Sangramjeet_Ghosh_Full_Stack_Engineer.pdf' },
-            { url: '../resumes/Data_Scientist_Machine_Learning.pdf', name: 'Sangramjeet_Ghosh_Data_Scientist_ML.pdf' },
-            { url: '../resumes/Backend_Software_Engineer.pdf', name: 'Sangramjeet_Ghosh_Backend_Engineer.pdf' },
-            { url: '../resumes/Frontend_Software_Engineer.pdf', name: 'Sangramjeet_Ghosh_Frontend_Engineer.pdf' },
-            { url: '../resumes/Desktop_Systems_Automation_Engineer.pdf', name: 'Sangramjeet_Ghosh_Desktop_Automation.pdf' },
-            { url: '../resumes/Sangramjeet_Ghosh_CV.pdf', name: 'Sangramjeet_Ghosh_Master_CV.pdf' }
+            { url: './resumes/AI_Agentic_Systems_Engineer.pdf', name: 'Sangramjeet_Ghosh_AI_Agentic_Engineer.pdf' },
+            { url: './resumes/Full_Stack_Software_Engineer.pdf', name: 'Sangramjeet_Ghosh_Full_Stack_Engineer.pdf' },
+            { url: './resumes/Data_Scientist_Machine_Learning.pdf', name: 'Sangramjeet_Ghosh_Data_Scientist_ML.pdf' },
+            { url: './resumes/Backend_Software_Engineer.pdf', name: 'Sangramjeet_Ghosh_Backend_Engineer.pdf' },
+            { url: './resumes/Frontend_Software_Engineer.pdf', name: 'Sangramjeet_Ghosh_Frontend_Engineer.pdf' },
+            { url: './resumes/Desktop_Systems_Automation_Engineer.pdf', name: 'Sangramjeet_Ghosh_Desktop_Automation.pdf' },
+            { url: './resumes/Non_IT_Resume.pdf', name: 'Sangramjeet_Ghosh_Non_IT_Resume.pdf' },
+            { url: './resumes/Sangramjeet_Ghosh_CV.pdf', name: 'Sangramjeet_Ghosh_Master_CV.pdf' }
         ];
         resumes.forEach((item, i) => {
             setTimeout(() => {

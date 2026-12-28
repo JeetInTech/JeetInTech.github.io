@@ -243,11 +243,12 @@ function selectGravNode(key) {
             '<span class="term-grav-val">• Published Book — Touchless Gestures &amp; HCI (Amazon)</span>\n' +
             '<span class="term-grav-val">• 30+ Verified Certifications (type <span class="term-grav-cmd">open creds</span>)</span>',
         resume:
-            '<span class="term-grav-sys">// DOWNLOADS (7 PROFILES)</span>\n' +
-            '<span class="term-grav-val">• <a href="./resumes/AI_Agentic_Systems_Engineer.pdf" download style="color:#7cc9ff;text-decoration:underline;">AI &amp; Agentic Systems Engineer</a></span>\n' +
-            '<span class="term-grav-val">• <a href="./resumes/Full_Stack_Software_Engineer.pdf" download style="color:#7cc9ff;text-decoration:underline;">Full-Stack Software Engineer</a></span>\n' +
-            '<span class="term-grav-val">• <a href="./resumes/Data_Scientist_Machine_Learning.pdf" download style="color:#7cc9ff;text-decoration:underline;">Data Scientist &amp; ML Engineer</a></span>\n' +
-            '<span class="term-grav-val">• <a href="./resumes/Sangramjeet_Ghosh_CV.pdf" download style="color:#7cc9ff;text-decoration:underline;">Complete Master CV (PDF)</a></span>',
+            '<span class="term-grav-sys">// RESUMES &amp; DIRECT LINKS (8 PROFILES)</span>\n' +
+            '<span class="term-grav-val">• <a href="./cv/" style="color:#7cc9ff;text-decoration:underline;">Complete Master CV</a> (/cv)</span>\n' +
+            '<span class="term-grav-val">• <a href="./agentic-resume/" style="color:#7cc9ff;text-decoration:underline;">AI &amp; Agentic Systems Engineer</a> (/agentic-resume)</span>\n' +
+            '<span class="term-grav-val">• <a href="./fullstack-resume/" style="color:#7cc9ff;text-decoration:underline;">Full-Stack Software Engineer</a> (/fullstack-resume)</span>\n' +
+            '<span class="term-grav-val">• <a href="./ml-resume/" style="color:#7cc9ff;text-decoration:underline;">Data Scientist &amp; ML Engineer</a> (/ml-resume)</span>\n' +
+            '<span class="term-grav-val">• <a href="./resumes/" style="color:#7cc9ff;text-decoration:underline;">Browse all 8 resumes →</a> (/resumes)</span>',
         contact:
             '<span class="term-grav-sys">// CONTACT</span>\n' +
             '<span class="term-grav-key">Email   </span> <a href="mailto:sangramjeet47@gmail.com" style="color:#7cc9ff;text-decoration:underline;">sangramjeet47@gmail.com</a>\n' +
