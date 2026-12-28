@@ -435,11 +435,36 @@
 
     function attachScrollTracker() {
         let ticking = false;
+        let lastY = window.scrollY || 0;
+        let barsHidden = false;
+        const HIDE_AFTER = 80;
+        const SHOW_TOP = 40;
+        const DELTA = 6;
+
+        function setBarsHidden(hide) {
+            if (hide === barsHidden) return;
+            barsHidden = hide;
+            document.body.classList.toggle('rv-bars-hidden', hide);
+        }
+
         window.addEventListener('scroll', () => {
-            if (ticking || totalPages <= 1) return;
+            if (ticking) return;
             ticking = true;
             window.requestAnimationFrame(() => {
-                updateVisiblePage();
+                const y = Math.max(0, window.scrollY || 0);
+                const dy = y - lastY;
+
+                const switcherOpen = els.switcher && els.switcher.classList.contains('open');
+                if (switcherOpen || y <= SHOW_TOP) {
+                    setBarsHidden(false);
+                } else if (dy > DELTA && y > HIDE_AFTER) {
+                    setBarsHidden(true);
+                } else if (dy < -DELTA) {
+                    setBarsHidden(false);
+                }
+
+                lastY = y;
+                if (totalPages > 1) updateVisiblePage();
                 ticking = false;
             });
         }, { passive: true });

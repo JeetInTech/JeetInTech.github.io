@@ -106,12 +106,29 @@ button {
 }
 
 /* ========================================================
-   TOP HEADER — Matched to Portfolio. header, zero blur jank
+   STICKY CHROME WRAPPER — Hides smoothly on scroll down
    ======================================================== */
-.rv-header {
+.rv-chrome {
     position: sticky;
     top: 0;
     z-index: 100;
+    width: 100%;
+    transform: translate3d(0, 0, 0);
+    transition: transform 0.28s var(--rv-ease);
+    will-change: transform;
+    contain: layout style;
+}
+
+body.rv-bars-hidden .rv-chrome {
+    transform: translate3d(0, -100%, 0);
+    pointer-events: none;
+}
+
+/* ========================================================
+   TOP HEADER — Matched to Portfolio. header, zero blur jank
+   ======================================================== */
+.rv-header {
+    position: relative;
     width: 100%;
     height: var(--rv-header-h);
     padding: 0 clamp(16px, 5vw, 56px);
@@ -121,8 +138,6 @@ button {
     gap: 16px;
     background: var(--rv-header-bg);
     border-bottom: 1px solid var(--rv-border);
-    transform: translateZ(0);
-    contain: layout style;
 }
 
 .rv-logo {
@@ -171,12 +186,10 @@ button {
 }
 
 /* ========================================================
-   STICKY VIEWER COMMAND BAR (Solid dark for 120 FPS scroll)
+   VIEWER COMMAND BAR (Solid dark for 120 FPS scroll)
    ======================================================== */
 .rv-toolbar {
-    position: sticky;
-    top: var(--rv-header-h);
-    z-index: 90;
+    position: relative;
     width: 100%;
     min-height: var(--rv-toolbar-h);
     padding: 8px clamp(12px, 4vw, 48px);
@@ -187,8 +200,6 @@ button {
     justify-content: space-between;
     gap: 12px;
     flex-wrap: wrap;
-    transform: translateZ(0);
-    contain: layout style;
 }
 
 .rv-toolbar-left,
@@ -724,6 +735,70 @@ button {
     flex-wrap: wrap;
 }
 
+/* Crawl-friendly semantic summary card below the document */
+.rv-seo-summary {
+    width: 100%;
+    max-width: 920px;
+    margin-top: 16px;
+    padding: 18px 20px;
+    border-radius: 12px;
+    border: 1px solid var(--rv-border);
+    background: rgba(10, 14, 20, 0.65);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.rv-seo-summary h2 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--rv-pure);
+    letter-spacing: -0.01em;
+}
+
+.rv-seo-summary p {
+    font-size: 0.84rem;
+    color: var(--rv-text-sec);
+    line-height: 1.6;
+}
+
+.rv-seo-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    list-style: none;
+}
+
+.rv-seo-tags li {
+    font-family: var(--rv-mono);
+    font-size: 0.7rem;
+    color: var(--rv-text-sec);
+    padding: 3px 9px;
+    border-radius: 999px;
+    border: 1px solid var(--rv-border);
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.rv-seo-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    padding-top: 4px;
+    font-size: 0.78rem;
+    font-family: var(--rv-mono);
+    color: var(--rv-text-muted);
+}
+
+.rv-seo-links a {
+    color: var(--rv-text-sec);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.rv-seo-links a:hover {
+    color: var(--rv-pure);
+}
+
 /* Toast notification */
 .rv-toast {
     position: fixed;
@@ -1077,11 +1152,13 @@ button {
         padding: 0 !important;
     }
     .rv-backdrop,
+    .rv-chrome,
     .rv-header,
     .rv-toolbar,
     .rv-doc-meta,
     .rv-page-badge,
     .rv-direct-bar,
+    .rv-seo-summary,
     .rv-footer,
     .rv-toast {
         display: none !important;
